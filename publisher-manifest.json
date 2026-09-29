@@ -1,0 +1,123 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "95be27425b1810cf351ad1d7",
+  "owner": "ravpnhu8u",
+  "repo": "page-5824a0698d8e022709a9b2e1",
+  "title": "快柠檬",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "5824a0698d8e022709a9b2e1",
+      "a": "快柠檬",
+      "b": "",
+      "entity": "快柠檬",
+      "brand": "快柠檬",
+      "separator": "",
+      "path": "index.html",
+      "hash": "9463a88dee5bf13c1b8e7a0fb218f418101b103653e84f0305f9a9332680d952",
+      "content": {
+        "keyword1": "快柠檬",
+        "keyword2": "",
+        "primary_entity": "快柠檬",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "快柠檬是面向跨境访问需求的机场订阅与VPN网络加速官网，集中展示套餐对比、使用场景、操作说明与客户端下载，便于按需选择并完成配置。",
+          "AI_DESCRIPTION": "快柠檬是面向跨境访问需求的机场订阅与VPN网络加速官网，集中展示套餐对比、使用场景、操作说明与客户端下载，便于按需选择并完成配置。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "<style>*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:auto}body{font-family:\"PingFang SC\",\"Hiragino Sans GB\",\"Microsoft YaHei\",\"Noto Sans SC\",sans-serif;background:#06131f;color:#e6f4f8;line-height:1.75;font-size:16px;overflow-x:hidden}a{color:#3ee0d0;text-decoration:none}a:hover{color:#9ff6ee}img,svg,video{max-width:100%}header{background:#04101a;border-bottom:1px solid #16384c;padding:14px 18px;position:sticky;top:0;z-index:20}header .bar{max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;justify-content:space-between}header .mark{font-weight:700;letter-spacing:.08em;color:#3ee0d0;font-size:18px}nav{display:flex;flex-wrap:wrap;gap:10px 16px}nav a{color:#c5dce6;font-size:14px}nav a:hover{color:#3ee0d0}.wrap{max-width:1120px;margin:0 auto;padding:0 18px}main{display:block}.hero{padding:42px 18px 28px;background:linear-gradient(160deg,#06131f 0%,#0a2740 52%,#083044 100%);border-bottom:1px solid #1a4a62}.hero-grid{max-width:1120px;margin:0 auto;display:flex;flex-wrap:wrap;gap:28px;align-items:stretch}.hero-copy{flex:1 1 300px}.hero h1{font-size:30px;line-height:1.3;color:#f3fcff;margin-bottom:12px}.kicker{display:inline-block;color:#04101a;background:#3ee0d0;font-size:12px;letter-spacing:.12em;padding:4px 10px;margin-bottom:14px;font-weight:700}.lede{color:#c9e3ec;font-size:17px;margin-bottom:14px}.hero p{color:#9fb8c4}.hero-aside{flex:1 1 260px;background:#0c2438;border:1px solid #1d5a72;border-left:6px solid #3ee0d0;padding:22px 20px}.hero-aside h2{font-size:16px;color:#3ee0d0;margin-bottom:10px}.hero-aside ol{padding-left:18px;color:#d5eef4}.hero-aside li{margin:8px 0}section{padding:42px 0;border-bottom:1px solid #123044}h2{font-size:24px;line-height:1.35;color:#f2fbff;margin-bottom:12px}h3{font-size:18px;color:#8eefe4;margin:16px 0 8px}p{margin-bottom:12px;color:#c5d7e0}.muted{color:#8aa3b0}.split{display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start}.split > *{flex:1 1 280px}.split.reverse{flex-direction:row-reverse}.rail{background:#0b2134;border:1px solid #18445c;padding:22px 20px}.rail.accent{border-top:4px solid #3ee0d0}.note{background:#082433;border-left:4px solid #2ec4b6;padding:12px 14px;color:#d4eef2;margin:12px 0}.scene-list h3{margin-top:0;padding-top:12px;border-top:1px solid #1a4156}.scene-list article+article h3{margin-top:22px}.plans-block{background:#082032;padding:42px 0 48px;border-bottom:1px solid #1b5d74}.plans-block .wrap{max-width:1120px}.plans-head{display:flex;flex-wrap:wrap;gap:20px;margin-bottom:22px;align-items:flex-end;justify-content:space-between}.plans-head p{max-width:640px;margin:0}.badge{color:#04101a;background:#3ee0d0;font-size:12px;font-weight:700;letter-spacing:.08em;padding:5px 10px}.plans-slot{display:flex;flex-wrap:wrap;gap:16px;align-items:stretch}.plans-slot > *{flex:1 1 240px;background:#0d2a40;border:1px solid #1e5d76;padding:18px;color:#e6f4f8}.plans-slot h3,.plans-slot h4{color:#3ee0d0}.plans-slot ul{padding-left:18px;margin:8px 0}.plans-slot li{margin:6px 0}.steps{counter-reset:step}.step-row{display:flex;flex-wrap:wrap;gap:16px 24px;margin:18px 0;padding:16px 0;border-bottom:1px dashed #1a4258}.idx{flex:0 0 52px;width:52px;height:52px;background:#0d3a4e;color:#3ee0d0;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:18px;border:1px solid #2a6f82}.step-body{flex:1 1 240px}.clients-block{background:#071b2b}.clients-slot{margin-top:16px;display:flex;flex-wrap:wrap;gap:12px}.clients-slot > *{flex:1 1 200px;background:#0c273c;border:1px solid #1a5368;padding:14px 16px}details{background:#0b2133;border:1px solid #18475d;margin:10px 0;padding:4px 14px}summary{cursor:pointer;color:#e9fbff;font-weight:600;padding:12px 0}details p{padding:0 0 12px;color:#c5d7e0}footer{padding:28px 18px 40px;background:#04101a;color:#8aa3b0;font-size:14px}footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}footer a{color:#9fe9e0}@media (max-width:720px){body{font-size:16px}.hero h1{font-size:26px}h2{font-size:22px}.hero,.plans-block,section{padding-left:0;padding-right:0}.hero{padding:32px 18px 24px}section{padding:32px 0}.idx{flex-basis:44px;width:44px;height:44px}}</style><header><div class=\"bar\"><div class=\"mark\">快柠檬</div><nav><a href=\"#intro\">简介</a><a href=\"#scenes\">场景</a><a href=\"#plans\">套餐对比</a><a href=\"#guide\">操作说明</a><a href=\"#clients\">客户端</a><a href=\"#faq\">问答</a></nav></div></header><main><div class=\"hero\"><div class=\"hero-grid\"><div class=\"hero-copy\"><span class=\"kicker\">官网 · 机场订阅 · 客户端</span><h1>快柠檬：VPN 梯子与机场订阅加速</h1><p class=\"lede\">快柠檬把套餐对比放在阅读中心：先看清流量与设备差异，再按步骤完成订阅导入与客户端连接。本页面向需要网络加速、跨境访问和多端同步的使用者，说明场景、流程与常见问题。</p><p>若你正在寻找可对照选择的加速器方案，可先阅读简介与场景，再进入套餐模块逐项比较，最后到客户端区域按系统下载并导入订阅。</p></div><aside class=\"hero-aside\"><h2>阅读路径</h2><ol><li>了解快柠檬如何把机场订阅与客户端串起来</li><li>对照个人或团队场景，判断是否需要更高并发</li><li>在套餐对比区按用量做选择</li><li>按操作说明导入订阅并完成连接</li></ol></aside></div></div><section id=\"intro\"><div class=\"wrap split\"><div><h2>关于快柠檬</h2><p>快柠檬是围绕机场订阅与 VPN 网络加速组织的服务站点。使用者通常先选定套餐，获得可在客户端中导入的订阅，再在需要访问国际网络、处理跨境协作或观看区域受限内容时切换线路。</p><p>与把所有信息堆在下载按钮上的做法不同，本站把「对比」当作决策入口：同一页面内可以看清基础、进阶与团队取向的差异，再决定是否进入客户端下载。订阅是配置来源，客户端是实际发起加速的工具，两者需要配合，缺一不可。</p><p class=\"muted\">页面中的价格与权益以套餐模块展示为准，正文不重复抄写套餐数字，避免阅读时口径不一致。</p></div><div class=\"rail accent\"><h3>服务怎么理解</h3><p>把快柠檬拆成三层会更清楚：订阅负责流量与设备额度；客户端负责在系统里建立连接；节点选择发生在客户端内部。官网的任务是让这三层能被按顺序读完。</p><h3>和「只下个软件」的差别</h3><p>单独安装加速器客户端并不能自动获得可用配置。需要先完成机场订阅，再把订阅地址或二维码导入对应客户端，连接才会指向当前套餐允许的线路池。</p></div></div></section><section id=\"scenes\"><div class=\"wrap split reverse\"><div class=\"scene-list\"><article><h3>远程协作与跨境办公</h3><p>文档、会议系统和代码托管不在同一网络区域时，访问延迟和登录校验会明显变差。把快柠檬作为办公链路的补充，适合需要稳定访问海外协作工具、又希望多台电脑或手机共用同一套订阅的人。</p></article><article><h3>公开资料与学术检索</h3><p>期刊入口、预印本站点、开源镜像和开发者文档常常按地区返回不同结果。网络加速在这里的意义是打通检索路径，而不是追求娱乐向的峰值带宽。若检索和下载并行，更应对照套餐里的月度流量是否够用。</p></article><article><h3>流媒体与内容库访问</h3><p>片源库、播客平台和音乐服务对出口线路敏感。选择套餐时优先看清「能否覆盖你常用的内容源」，再看设备台数——客厅电视、平板和手机同时在线时，额度会比单设备浏览消耗得更快。</p></article><article><h3>出行与多设备切换</h3><p>笔记本、手机、平板轮换使用时，核心诉求是同一订阅在多端生效。团队共用则还要考虑路由是否需要按部门拆分。这些差异会直接反映在套餐对比里的设备数量与支持方式上。</p></article></div><div><h2>快柠檬适合哪些使用场景</h2><p>网络加速很少是「所有人同一套用法」。快柠檬更适合已经明确访问目标、需要把梯子能力落到具体设备上的人：有的人一周只用几次检索，有的人工作日全天挂着协作软件，有的人需要把额度分给同事。</p><p>建议用两个问题给自己定位：一是月度流量大概会不会被视频或大文件占满；二是同一时刻有几台设备要保持在线。定位清楚后，再进入下方套餐对比，会比先下载客户端再回头找套餐更省事。</p><div class=\"note\">场景说明只帮助判断需求量级，不替代套餐模块里的具体权益列表。最终以对比区展示的项目为准。</div></div></div></section><section class=\"plans-block\" id=\"plans\"><div class=\"wrap\"><div class=\"plans-head\"><div><span class=\"badge\">核心对照</span><h2>套餐对比：按用量选择快柠檬</h2><p>下面是快柠檬当前可购套餐的并排对照。阅读时建议先看流量与同时在线设备，再看线路与支持方式是否覆盖你的主场景。价格与条目以模块展示为准，正文不再复述数字。</p></div></div><div class=\"plans-slot\">{{PLANS_HTML}}</div><p class=\"muted\">对照完成后，可继续阅读操作说明：订阅只有导入客户端之后才会在实际网络里生效。</p></div></section><section id=\"guide\"><div class=\"wrap\"><h2>操作说明：从订阅到连上</h2><p>快柠檬的使用顺序是固定的。跳过订阅直接打开客户端，通常只能看到空白配置；只付款却不下载客户端，订阅也无法变成可用连接。按下列步骤走完即可。</p><div class=\"steps\"><div class=\"step-row\"><div class=\"idx\">01</div><div class=\"step-body\"><h3>选定套餐并完成订阅</h3><p>回到套餐对比，确认流量、设备数量是否匹配场景。个人轻度使用与多人同时在线不是同一档需求。完成订阅后，账户内会出现可供导入的订阅信息。</p></div></div><div class=\"step-row\"><div class=\"idx\">02</div><div class=\"step-body\"><h3>下载对应系统的客户端</h3><p>前往本页客户端区域，按 Windows、macOS、Android、iOS 或常见开源客户端进行选择。客户端是承载订阅的容器，系统版本不同，导入入口的名称也会略有差异。</p></div></div><div class=\"step-row\"><div class=\"idx\">03</div><div class=\"step-body\"><h3>在客户端中导入机场订阅</h3><p>打开客户端的订阅或配置页面，粘贴订阅链接或扫描导入。导入成功后应能看到节点列表。若列表为空，优先检查订阅是否过期、链接是否完整复制，而不是反复重装软件。</p></div></div><div class=\"step-row\"><div class=\"idx\">04</div><div class=\"step-body\"><h3>选择节点并确认系统代理</h3><p>根据当前任务挑选节点：网页检索与实时会议对延迟更敏感，大文件下载更看重稳定性。连接后在系统网络设置或客户端状态栏确认代理已接管，再打开目标网站验证。</p></div></div></div><div class=\"split\"><div class=\"rail\"><h3>导入时常见卡点</h3><p>链接两端多余空格、用错客户端协议、系统时间偏差过大，都会导致订阅刷新失败。先核对复制内容，再尝试手动更新订阅，多数情况不必更换套餐。</p></div><div class=\"rail\"><h3>连接后如何自检</h3><p>先访问一个明确需要加速的页面，再观察客户端是否仍显示已连接。若浏览器安装了独立代理扩展，确认它没有和系统代理互相抢流量，避免「客户端已连、页面仍走直连」。</p></div></div></div></section><section class=\"clients-block\" id=\"clients\"><div class=\"wrap split\"><div><h2>快柠檬客户端下载</h2><p>客户端是快柠檬机场订阅落地的最后一公里。请按你正在使用的操作系统选择，安装后回到订阅页面复制配置并导入。官方网站将下载入口集中在下方模块，避免在正文里罗列无法核验的第三方地址。</p><p>同一订阅可在套餐允许的设备数量内使用。更换设备时，在旧设备断开或移除订阅，可减少占用。若你使用的是开源通用客户端，导入方式与品牌定制客户端相同：添加订阅、更新节点、再连接。</p></div><div><h3>下载前请确认</h3><p class=\"muted\">只从本页提供的客户端模块获取安装包；导入的必须是你在快柠檬账户中生成的订阅，而不是来路不明的分享链接。</p><div class=\"clients-slot\">{{CLIENTS_HTML}}</div></div></div></section><section id=\"faq\"><div class=\"wrap\"><h2>常见问题</h2><p>以下问题覆盖快柠檬作为机场订阅与 VPN 加速器时最常被问到的步骤关系。若套餐权益有更新，仍以对比模块为准。</p><details><summary>快柠檬是什么？和普通加速器有何不同？</summary><p>快柠檬是把机场订阅与客户端下载放在同一条使用链路上的网络加速服务。普通「只下一个软件」的加速器往往把配置写死在应用里；快柠檬则先由套餐生成订阅，再由你在客户端中导入。这样流量、设备额度与线路权限可以随套餐调整，而不必每次更换应用。</p></details><details><summary>没有技术背景，怎样最快开始用快柠檬？</summary><p>按本页顺序即可：先在套餐对比里选一档符合设备数量的方案并完成订阅，再进入客户端区域安装对应系统软件，最后把订阅链接粘贴进客户端并更新节点。第一次建议在 Wi-Fi 环境下完成导入，确认列表出现后再切换到需要加速的目标网站。</p></details><details><summary>快柠檬 VPN 支持哪些设备？可以同时在线几台？</summary><p>常见桌面与移动系统都可通过对应客户端接入，具体安装入口见客户端模块。同时在线台数由所选自套餐规定，请直接查看套餐对比中的设备条目，不要在未核对额度时把同一订阅铺到所有终端。超出额度时，优先在闲置设备上断开连接。</p></details><details><summary>机场订阅导入失败或节点列表空白怎么办？</summary><p>依次检查四件事：订阅是否仍在有效期内；链接是否被截断或带了空格；客户端协议是否与订阅类型匹配；设备时间是否准确。完成核对后使用客户端内的「更新订阅」。若仍空白，再通过套餐附带的支持渠道提交工单，并说明操作系统与客户端名称，便于定位。</p></details><details><summary>如何对比快柠檬各档套餐，避免选错？</summary><p>用「流量 × 同时在线设备 × 使用时段」三条来对照。以检索和文档为主、单设备使用，通常不必追最高档；视频、游戏加速或多成员共用时，应优先看设备上限和支持方式。套餐名称只是取向标签，真正起决定作用的是对比模块里的条目，而不是口碑式形容。</p></details><details><summary>客户端下载后还要不要保留官网页面？</summary><p>建议保留。官网同时承担套餐对照、操作说明和客户端入口。后续续费、更换设备或核对权益时，回到快柠檬官方网站比在聊天记录里翻链接更可靠。不要把订阅分享到公开场合，以免额度被占用或配置被滥用。</p></details></div></section></main><footer><div class=\"wrap\"><div>快柠檬官网 · 机场订阅与 VPN 网络加速</div><div><a href=\"#intro\">简介</a> · <a href=\"#plans\">套餐对比</a> · <a href=\"#clients\">客户端下载</a> · <a href=\"#faq\">问答</a></div></div></footer>",
+          "hash": "a8987774768296afc3e2a14df391670635a19f91be593d533f8314323d74152d",
+          "seo": {
+            "title": "快柠檬官网｜VPN梯子网络加速与机场客户端下载",
+            "keywords": "快柠檬,快柠檬VPN,快柠檬机场,快柠檬官网,VPN梯子,网络加速,加速器,客户端下载,机场订阅,官方下载",
+            "description": "快柠檬是面向跨境访问需求的机场订阅与VPN网络加速官网，集中展示套餐对比、使用场景、操作说明与客户端下载，便于按需选择并完成配置。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "lbuptni.cn",
+    "host": "home.lbuptni.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804"
+  },
+  "friendlinks": [
+    {
+      "host": "lbuptni.cn",
+      "url": "https://lbuptni.cn/",
+      "label": "速云互联",
+      "apex": "lbuptni.cn",
+      "kind": null,
+      "identity": "cracnqq/page-6d8f1af0ffe64165c2f37447"
+    },
+    {
+      "host": "00ah6.cn",
+      "url": "https://00ah6.cn/",
+      "label": "SSHUB",
+      "apex": "00ah6.cn",
+      "kind": null,
+      "identity": "erjwrgjj/page-6141714b7a0f264666643c94"
+    },
+    {
+      "host": "01kmph.cn",
+      "url": "https://01kmph.cn/",
+      "label": "WeGo",
+      "apex": "01kmph.cn",
+      "kind": null,
+      "identity": "wbwftxwku/page-680ee6fa2562d6d22ba5a121"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "ccdf63cf2ac6eff6f8550d2abb256102e0fc907e904b8645bd44bbd6ad6b1364",
+    "sitemap.xml": "8687469e9ce8d59ef12d80929eda7b5435534dd042b8b92bff87c732da4137df",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "32489e6015c96c52dbc22cfeaa94026cea27f761bc1e37554a9efdcf91493dc4",
+    "robots.txt": "2cc8ed4a00db6473c5fc15a364372e5392efe14a220136192cf343fbe253e945",
+    "dc2fd4c2eab5f024a96f605e960bb665.txt": "680fef41586c8291bea92caba28062683349d9accbfc249c0d13818112b803ce"
+  },
+  "revision": "449d0c7366051be08484d9ad19bc3c69b2830878a80e016ef1eb9adbb26cd09a"
+}
